@@ -9,7 +9,7 @@ export default function Home() {
     <main className="home-container">
       <div className="home-content">
         <p className="welcome-tag">WELCOME TO MY PORTFOLIO</p>
-        <h1>Hi, I'm <span className="highlight">Vindya Kumari</span></h1>
+        <h1>Hi, I'm <span className="highlight">Nayomi Vindya </span></h1>
         <p className="description">
           An aspiring Full-Stack Developer & UI/UX Designer studying at ITUM. I build accessible, user-friendly, and meaningful web applications. Ready for internship opportunities!
         </p>
