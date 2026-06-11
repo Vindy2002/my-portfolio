@@ -1,0 +1,14 @@
+/* src/Pages/Projects.css */
+.projects-container { padding: 60px 80px; background-color: #020617; color: white; min-height: 80vh; }
+.projects-header { text-align: center; margin-bottom: 50px; }
+.projects-header h2 { font-size: 36px; color: #3b82f6; }
+.subtitle { color: #64748b; font-size: 15px; margin-top: 5px; }
+.projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto; }
+.project-card { background-color: #0f172a; border: 1px solid #1e293b; padding: 25px; border-radius: 12px; display: flex; flex-direction: column; justify-content: space-between; transition: all 0.3s ease; }
+.project-card:hover { transform: translateY(-5px); border-color: #3b82f6; }
+.project-title { font-size: 20px; margin-bottom: 12px; color: #f8fafc; }
+.project-desc { color: #94a3b8; font-size: 14px; line-height: 1.6; margin-bottom: 20px; }
+.project-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 25px; }
+.tech-badge { background-color: #1e293b; color: #3b82f6; font-size: 12px; padding: 4px 10px; border-radius: 4px; font-family: monospace; }
+.project-actions { border-top: 1px solid #1e293b; padding-top: 15px; }
+.github-link { color: #3b82f6; text-decoration: none; font-size: 14px; font-weight: 500; }

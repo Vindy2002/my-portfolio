@@ -1,0 +1,12 @@
+/* src/Pages/About.css */
+.about-container { padding: 60px 80px; background-color: #0f172a; color: white; min-height: 80vh; }
+.about-header { text-align: center; margin-bottom: 50px; }
+.about-header h2 { font-size: 36px; color: #3b82f6; }
+.underline { width: 60px; height: 4px; background-color: #3b82f6; margin: 10px auto; border-radius: 2px; }
+.about-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 50px; max-w: 1100px; margin: 0 auto; }
+.about-info h3, .about-skills h3 { font-size: 22px; margin-bottom: 20px; color: #e2e8f0; }
+.about-info p { color: #94a3b8; line-height: 1.7; margin-bottom: 20px; }
+.edu-card { background-color: #1e293b; padding: 20px; border-radius: 10px; border-left: 4px solid #3b82f6; margin-top: 30px; }
+.sub-text { font-size: 14px; color: #64748b; margin-top: 5px; }
+.skills-flex { display: flex; flex-wrap: wrap; gap: 12px; }
+.skill-tag { background-color: #1e293b; color: #3b82f6; padding: 8px 16px; border-radius: 6px; font-weight: 500; border: 1px solid #334155; }
